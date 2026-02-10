@@ -33,6 +33,11 @@ A modern, scalable e-commerce backend built with Spring Boot 4 and Java 21, foll
 - PostgreSQL 15+
 - Redis 7+
 
+## 🔒 Security Measures
+- **Environment Isolation**: Sensitive data is managed via environment variables (never hardcoded).
+- **Password Hashing**: BCrypt hashing for secure user credential storage.
+- **Stateless Auth**: JWT implementation with secure signing keys.
+- **Input Validation**: Strict validation for all API endpoints to prevent injection.
 ## 🏃 Quick Start
 
 ### 1. Clone the repository
