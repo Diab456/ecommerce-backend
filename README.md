@@ -81,10 +81,10 @@ POST /api/auth/register
 Content-Type: application/json
 
 {
-  "firstName": "John",
-  "lastName": "Doe",
-  "email": "john@example.com",
-  "password": "SecurePassword123!"
+  "firstName": "Mohamed",
+  "lastName": "Diab",
+  "email": "diab@gmail.com",
+  "password": "diab123!"
 }
 ```
 
@@ -94,8 +94,8 @@ POST /api/auth/login
 Content-Type: application/json
 
 {
-  "email": "john@example.com",
-  "password": "SecurePassword123!"
+  "email": "diab@gmail.com",
+  "password": "diab123!"
 }
 ```
 
